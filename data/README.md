@@ -1,0 +1,1 @@
+Download cookie_cats.csv from https://www.kaggle.com/datasets/mursideyarkin/mobile-games-ab-testing-cookie-cats and place it here. Change the read_csv path in the notebook if needed. Expected columns: userid, version, sum_gamerounds, retention_1, retention_7.
